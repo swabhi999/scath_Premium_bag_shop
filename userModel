@@ -1,0 +1,24 @@
+
+///USER
+
+
+username  - string
+full name - string
+emial address  - string 
+cart  - []
+ isAdmin - boolean
+order no - number
+contact no -- number
+pictuer - string -- db
+
+
+
+// PORDUCT
+
+name --- string
+image --string
+discount price
+price 
+bg-color
+text-color
+
