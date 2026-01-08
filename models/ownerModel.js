@@ -12,7 +12,6 @@ ownerSchema =  mongoose.Schema({
     },
     fullname: {
         type: String,
-        required: true,
         minLength:3,
         trim:true,
     },
@@ -22,6 +21,6 @@ ownerSchema =  mongoose.Schema({
 })
 
 
-const user = mongoose.model('user',ownerSchema);
+const owner = mongoose.model('owner',ownerSchema);
 
-module.exports = user;
+module.exports = owner;

@@ -10,10 +10,8 @@ const mongoose = require('mongoose');
 // text-color
 
 
-userShcema =  mongoose.Schema({
+productSchema =  mongoose.Schema({
     name: String,
-    password: String,
-
     discountPrice:{
         type:Number,
         default:0,
@@ -24,6 +22,6 @@ userShcema =  mongoose.Schema({
     image: String,
    
 })
-product = mongoose.model('product',userShcema);
+product = mongoose.model('product',productSchema);
 
 module.exports = product;

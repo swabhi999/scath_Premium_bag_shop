@@ -21,7 +21,6 @@ userSchema =  mongoose.Schema({
     email:String,
     fullname: {
         type: String,
-        required: true,
         minLength:3,
         trim:true,
     },
